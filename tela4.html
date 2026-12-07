@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="tela4.css">
+</head>
+<body>
+  <div class="topo">
+    <h2>METALÚRGICA DIGITAL IHM v2.4 - IoT Online</h2>
+    <div>Planta Industrial • Células Robotizadas &amp; Estamparia | Modo Técnico (Tablet) | Modo Engenheiro (Gestão) | Turno 02 • 20:44</div>
+    <a href="index.html">1. Monitoramento &amp; Alertas (4)</a>
+    <a href="tela2.html">2. Detalhe do Robô / Ativo</a>
+    <a href="tela3.html">3. Ordem de Serviço (OS) (1)</a>
+    <a href="tela4.html" class=ativa>4. Comunicados &amp; Decisões</a>
+  </div>
+  <div class="pagina">
+    <div class="caixa"><b>Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</b> - Controles ampliados para toque, alertas críticos em destaque e acesso direto à Ordem de Serviço. (Dados Restritos da Planta)</div>
+    <h1>Mural de Comunicados &amp; Decisões Operacionais</h1>
+    <div>Canal oficial entre Engenharia de Produção e Equipe de Manutenção do chão de fábrica.</div>
+    <div class="lista">
+      <div class="caixa">
+        <h3>Registrar Decisão / Comunicado</h3>
+        Título da Diretriz *
+        <input placeholder="Ex: Redirecionamento de lote para Célula R-02">
+        Categoria
+        <select><option>Decisão de Engenharia</option><option>Segurança / NR-12</option><option>Passagem de Turno</option></select>
+        Responsável *
+        <input placeholder="Eng. Rodrigo M.">
+        Instrução Operacional *
+        <textarea rows="4" placeholder="Detalhe o procedimento para os operadores e técnicos de manutenção..."></textarea>
+        <a class="botao azul" href="tela4.html">Publicar no Mural da Planta</a>
+      </div>
+      <div>
+        <div class="caixa">
+          <small>Decisão de Engenharia - Hoje, 19:45</small>
+          <h3>Redirecionamento Temporário de Lote — Célula R-01 para R-05</h3>
+          <p>Devido ao sobreaquecimento do transformador no Robô R-01, o lote #442 de chassis deve ser absorvido pela célula FANUC R-05 até a conclusão da Ordem de Serviço.</p>
+          <small>Publicado por: Eng. Rodrigo Rabenhorst</small>
+        </div>
+        <div class="caixa amarelo">
+          <small>Segurança / NR-12 - Hoje, 14:00</small>
+          <h3>Inspeção Obrigatória de Cortinas de Luz NR-12 (Estamparia)</h3>
+          <p>Antes de rearmar qualquer prensa hidráulica após manutenção corretiva, validar o teste de intertravamento óptico junto ao líder de turno.</p>
+          <small>Publicado por: Segurança do Trabalho</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

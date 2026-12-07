@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topo">
+     <div id="img" class= "titulo" src="" ></div>
+    <h2 class= "titulo">METALÚRGICA DIGITAL IHM v2.4 - IoT Online</h2>
+    <div >Planta Industrial • Células Robotizadas &amp; Estamparia | Modo Técnico (Tablet) | Modo Engenheiro (Gestão) | Turno 02 • 20:44</div>
+    <a href="index.html" class=ativa>1. Monitoramento &amp; Alertas (4)</a>
+    <a href="tela2.html">2. Detalhe do Robô / Ativo</a>
+    <a href="tela3.html">3. Ordem de Serviço (OS) (1)</a>
+    <a href="tela4.html">4. Comunicados &amp; Decisões</a>
+    
+  </div>
+  <div class="pagina">
+    <div class="caixa"><b>Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</b> - Controles ampliados para toque, alertas críticos em destaque e acesso direto à Ordem de Serviço. (Dados Restritos da Planta)</div>
+    <h1>Monitoramento da Linha de Produção</h1>
+    <div>Telemetria atualizada via sensores IoT (Simulação Client-Side)</div>
+    <div class="caixa vermelho">
+      <b>AÇÃO IMEDIATA NECESSÁRIA</b> - 2 equipamento(s) em falha crítica
+      <h3>Robô Solda Ponto KUKA KR-210 (R-01) — Solda Ponto</h3>
+      <p>Sobreaquecimento crítico no transformador de solda (94°C). Bloqueio automático acionado.</p>
+      <a class="botao" href="tela2.html">Inspecionar Robô</a>
+      <a class="botao vermelho" href="tela3.html">Abrir OS Urgente</a>
+    </div>
+    <div class="lista">
+      <div class="caixa"><small>OEE GLOBAL DA PLANTA</small><h1>78.4%</h1>Meta: 85% - Eficiência Global dos Equipamentos no turno</div>
+      <div class="caixa"><small>ATIVOS EM OPERAÇÃO (OK)</small><h1>2</h1>de 8 ativos - Parâmetros nominais de corrente e vibração</div>
+      <div class="caixa"><small>ALERTA PREDITIVO (ATENÇÃO)</small><h1>2</h1>Monitorar - Desvio de temperatura ou ciclo próximo a revisão</div>
+      <div class="caixa"><small>PARADA / FALHA CRÍTICA</small><h1>2</h1>Crítico - Equipamentos bloqueados aguardando OS</div>
+    </div>
+    <div class="caixa">
+      BUSCAR ATIVO / CÓDIGO IOT
+      <input placeholder="Ex: R-01, KUKA, Solda, Prensa...">
+      SETOR DA PLANTA
+      <select><option>Todos os Setores (4)</option><option>Solda Ponto</option><option>Solda MIG</option><option>Estamparia</option><option>Pintura</option></select>
+      ESTADO:
+      <a class="botao" href="index.html">Todos</a>
+      <a class="botao" href="index.html">Ok (Normal)</a>
+      <a class="botao" href="index.html">Atenção</a>
+      <a class="botao" href="index.html">Falha Crítica</a>
+      <a class="botao" href="index.html">Limpar Filtros</a>
+    </div>
+    <div class="lista">
+      <div class="caixa vermelho">
+        <b>R-01 FALHA</b>
+        <h3>Robô Solda Ponto KUKA KR-210</h3>
+        <div>Setor: Solda Ponto</div>
+        <p>Sobreaquecimento crítico no transformador de solda (94°C). Bloqueio automático acionado.</p>
+        <div>TEMP: 94°C | OEE: 61.5% | VIBRAÇÃO: 4.2</div><br>
+        <a class="botao" href="tela2.html">Detalhes</a>
+        <a class="botao vermelho" href="tela3.html">Abrir OS</a>
+      </div>
+      <div class="caixa amarelo">
+        <b>R-02 ATENÇÃO</b>
+        <h3>Robô Solda MIG ABB IRB-2600</h3>
+        <div>Setor: Solda MIG</div>
+        <p>Oscilação na vazão do gás de proteção e proximidade do limite térmico (76°C).</p>
+        <div>TEMP: 76°C | OEE: 83% | VIBRAÇÃO: 3.1</div><br>
+        <a class="botao" href="tela2.html">Detalhes</a>
+        <a class="botao azul" href="tela3.html">Abrir OS</a>
+      </div>
+      <div class="caixa vermelho">
+        <b>P-04 FALHA</b>
+        <h3>Prensa Hidráulica Schuler 800T</h3>
+        <div>Setor: Estamparia</div>
+        <p>Queda abrupta de pressão no circuito hidráulico secundário e vibração elevada.</p>
+        <div>TEMP: 88°C | OEE: 54% | VIBRAÇÃO: 6.8</div><br>
+        <a class="botao" href="tela2.html">Detalhes</a>
+        <a class="botao vermelho" href="tela3.html">Abrir OS</a>
+      </div>
+      <div class="caixa ">
+        <b>R-05 OK</b>
+        <h3>Robô Solda Ponto FANUC R-2000iC</h3>
+        <div>Setor: Solda Ponto</div>
+        <p>Operando dentro dos parâmetros ideais.</p>
+        <div>TEMP: 58°C | OEE: 94.8% | VIBRAÇÃO: 1.4</div><br>
+        <a class="botao" href="tela2.html">Detalhes</a>
+        <a class="botao azul" href="tela3.html">Abrir OS</a>
+      </div>
+      <div class="caixa ">
+        <b>PT-02 OK</b>
+        <h3>Cabine Pintura Eletrostática Dürr</h3>
+        <div>Setor: Pintura</div>
+        <p>Pressão positiva da cabine e exaustão estabilizadas.</p>
+        <div>TEMP: 26°C | OEE: 91.5% | VIBRAÇÃO: 0.9</div><br>
+        <a class="botao" href="tela2.html">Detalhes</a>
+        <a class="botao azul" href="tela3.html">Abrir OS</a>
+      </div>
+      <div class="caixa amarelo">
+        <b>R-08 ATENÇÃO</b>
+        <h3>Robô Solda MIG Yaskawa Motoman</h3>
+        <div>Setor: Solda MIG</div>
+        <p>Contador atingiu 98,6% da vida útil preventiva do redutor do eixo 3.</p>
+        <div>TEMP: 71°C | OEE: 85.4% | VIBRAÇÃO: 2.7</div><br>
+        <a class="botao" href="tela2.html">Detalhes</a>
+        <a class="botao azul" href="tela3.html">Abrir OS</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="tela2.css">
+</head>
+<body>
+  <div class="topo">
+    <h2>METALÚRGICA DIGITAL IHM v2.4 - IoT Online</h2>
+    <div>Planta Industrial • Células Robotizadas &amp; Estamparia | Modo Técnico (Tablet) | Modo Engenheiro (Gestão) | Turno 02 • 20:44</div>
+    <a href="index.html">1. Monitoramento &amp; Alertas (4)</a>
+    <a href="tela2.html" class=ativa>2. Detalhe do Robô / Ativo</a>
+    <a href="tela3.html">3. Ordem de Serviço (OS) (1)</a>
+    <a href="tela4.html">4. Comunicados &amp; Decisões</a>
+  </div>
+  <div class="pagina">
+    <div class="caixa"><b>Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</b> - Controles ampliados para toque, alertas críticos em destaque e acesso direto à Ordem de Serviço. (Dados Restritos da Planta)</div>
+    <div class="caixa">
+      <a class="botao" href="index.html">← Voltar ao Monitoramento</a>
+      TROCAR ATIVO:
+      <select><option>[R-01] Robô Solda Ponto KUKA KR-210</option><option>[R-02] Robô Solda MIG ABB IRB-2600</option><option>[P-04] Prensa Hidráulica Schuler 800T</option></select>
+    </div>
+    <div class="caixa">
+      <b>R-01 | FALHA | Setor: Solda Ponto</b>
+      <h1>Robô Solda Ponto KUKA KR-210</h1>
+      <div>Célula principal de ponteamento estrutural do chassi — Linha Automotiva A.</div><br>
+      <a class="botao azul" href="tela3.html">Abrir Ordem de Serviço para este Ativo</a>
+    </div>
+    <div class="lista">
+      <div class="caixa"><small>TEMPERATURA</small><h1>94 °C</h1>Limite nominal: 80 °C</div>
+      <div class="caixa"><small>CORRENTE ELÉTRICA</small><h1>48.5 A</h1>Trifásico 380V</div>
+      <div class="caixa"><small>CICLOS OPERADOS</small><h1>142.890</h1>Revisão a cada 150k</div>
+      <div class="caixa"><small>VIBRAÇÃO EIXO</small><h1>4.2 mm/s</h1>ISO 10816-3</div>
+    </div>
+    <div class="lista">
+      <div class="caixa">
+        <h3>Especificações Técnicas do Equipamento</h3>
+        <p><b>Fabricante / Modelo:</b> KUKA Robotics KR 210 R2700</p>
+        <p><b>Carga Útil Máxima:</b> 210 kg / Alcance 2.700 mm</p>
+        <p><b>Controlador IHM:</b> KR C4 Industrial Ethernet</p>
+        <p><b>Pinça de Solda:</b> Servo-pinça MFDC 1000Hz</p>
+        <p><b>Protocolo IoT:</b> OPC-UA / MQTT Broker Planta 01</p>
+        <p><b>Última Preventiva:</b> 12/10/2026</p>
+      </div>
+      <div class="caixa">
+        <h3>Histórico de Alertas e Telemetria IoT</h3>
+        <p><b>FALHA</b> (Hoje, 19:42) - Alarme E-402: Temperatura do transformador excedeu 90°C.</p>
+        <p><b>ATENÇÃO</b> (Hoje, 18:15) - Pré-alarme térmico: 82°C detectado durante pico de ciclo.</p>
+        <p><b>OK</b> (Ontem, 14:10) - Calibração de eletrodos concluída sem desvios.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

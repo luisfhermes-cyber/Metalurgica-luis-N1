@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="tela3.css">
+</head>
+<body>
+  <div class="topo">
+    <h2>METALÚRGICA DIGITAL IHM v2.4 - IoT Online</h2>
+    <div>Planta Industrial • Células Robotizadas &amp; Estamparia | Modo Técnico (Tablet) | Modo Engenheiro (Gestão) | Turno 02 • 20:44</div>
+    <a href="index.html">1. Monitoramento &amp; Alertas (4)</a>
+    <a href="tela2.html">2. Detalhe do Robô / Ativo</a>
+    <a href="tela3.html" class=ativa>3. Ordem de Serviço (OS) (1)</a>
+    <a href="tela4.html">4. Comunicados &amp; Decisões</a>
+  </div>
+  <div class="pagina">
+    <div class="caixa"><b>Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</b> - Controles ampliados para toque, alertas críticos em destaque e acesso direto à Ordem de Serviço. (Dados Restritos da Planta)</div>
+    <h1>Abertura e Gestão de Ordem de Serviço (OS)</h1>
+    <div>Registre ocorrências de manutenção corretiva ou preditiva com validação de dados e salvamento de rascunho local.</div>
+    <div class="lista">
+      <div class="caixa">
+        <h3>Nova Ordem de Serviço (* Campos obrigatórios)</h3>
+        Equipamento / Robô Alvo *
+        <select><option>Selecione o equipamento...</option><option>[R-01] Robô Solda Ponto KUKA KR-210</option><option>[P-04] Prensa Hidráulica Schuler 800T</option></select>
+        Nível de Prioridade *
+        <select><option>Selecione a prioridade...</option><option>Crítica (Linha Parada)</option><option>Alta</option><option>Média</option><option>Baixa</option></select>
+        Nome / Matrícula do Solicitante *
+        <input placeholder="Ex: Carlos Silva (Mat. 4092)">
+        E-mail Corporativo *
+        <input placeholder="tecnico@metalurgica.com.br">
+        Telefone / Celular de Turno *
+        <input placeholder="(49) 99988-7766">
+        Diagnóstico Inicial / Sintoma Observado *
+        <textarea rows="4" placeholder="Descreva o código de alarme na IHM, ruído anormal, temperatura medida ou peça danificada (mínimo 15 caracteres)..."></textarea>
+        <a class="botao" href="tela3.html">Salvar Rascunho Local</a>
+        <a class="botao" href="tela3.html">Limpar</a>
+        <a class="botao azul" href="tela3.html">Emitir Ordem de Serviço</a>
+      </div>
+      <div class="caixa">
+        <h3>Ordens de Serviço Ativas (1 ativa)</h3>
+        <div class="caixa vermelho">
+          <b>OS-2026-089 - Crítica (Linha Parada)</b>
+          <h4>[P-04] Prensa Hidráulica Schuler 800T</h4>
+          <p>Vazamento identificado no bloco distribuidor hidráulico B. Necessária substituição de vedação.</p>
+          <small>Solicitante: Marcos Oliveira (Mat. 3104) - Hoje, 19:35</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
